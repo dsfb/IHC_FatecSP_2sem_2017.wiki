@@ -6,11 +6,11 @@ Os dados de login são:
 Perfil Manager:
 usuário: pedro.santana@acme.com
 senha: 123456
----
+
 Perfil RH:
 usuário: mariana.garcia@acme.com
 senha: 123456
----
+
 Perfil Usuário:
 usuário: diego.alves@acme.com
 senha: 123456
