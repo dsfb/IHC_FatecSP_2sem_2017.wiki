@@ -14,8 +14,10 @@ senha: 123456
 Perfil Usuário:
 usuário: diego.alves@acme.com
 senha: 123456
+
 usuário: rodrigo.silva@acme.com
 senha: 123456
+
 usuário: roger.flores@acme.com
 senha: 123456
 
